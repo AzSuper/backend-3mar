@@ -14,3 +14,5 @@
 2025-08-18 19:24:11:2411 [31merror[39m: [31mUser registration failed: code=42P01 detail=relation "users" does not exist[39m
 2025-08-18 19:24:44:2444 [31merror[39m: [31mUser registration failed: code=42P01 detail=relation "users" does not exist[39m
 2025-08-18 19:25:16:2516 [31merror[39m: [31mUser registration failed: code=42P01 detail=relation "users" does not exist[39m
+2025-08-20 13:21:35:2135 [31merror[39m: [31m❌ Database connection failed[39m
+2025-08-20 13:23:14:2314 [31merror[39m: [31m❌ Database connection failed[39m

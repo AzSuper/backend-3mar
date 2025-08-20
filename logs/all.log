@@ -88,3 +88,9 @@
 2025-08-18 20:16:05:165 [35mhttp[39m: [35m::1 - - [18/Aug/2025:17:16:05 +0000] "POST /api/posts HTTP/1.1" - - "-" "curl/8.15.0"[39m
 2025-08-18 20:16:35:1635 [35mhttp[39m: [35m::1 - - [18/Aug/2025:17:16:35 +0000] "POST /api/users/login/advertiser HTTP/1.1" 200 176 "-" "curl/8.15.0"[39m
 2025-08-18 20:19:05:195 [35mhttp[39m: [35m::1 - - [18/Aug/2025:17:19:05 +0000] "POST /api/posts HTTP/1.1" 201 507 "-" "PostmanRuntime/7.45.0"[39m
+2025-08-20 13:21:34:2134 [32minfo[39m: [32m🚀 Server is running on port 5000[39m
+2025-08-20 13:21:34:2134 [32minfo[39m: [32m📊 Environment: development[39m
+2025-08-20 13:21:35:2135 [31merror[39m: [31m❌ Database connection failed[39m
+2025-08-20 13:23:14:2314 [32minfo[39m: [32m🚀 Server is running on port 5000[39m
+2025-08-20 13:23:14:2314 [32minfo[39m: [32m📊 Environment: development[39m
+2025-08-20 13:23:14:2314 [31merror[39m: [31m❌ Database connection failed[39m
